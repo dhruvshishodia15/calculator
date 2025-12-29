@@ -1,0 +1,44 @@
+body{
+    background-color: black;
+}
+.calculator{
+    background-color: azure;
+    height: 400px;
+    width: 300px;
+    margin: auto;
+    margin-top: 60px;
+    border-radius: 25px;
+}
+
+#display{
+    width: 100px;
+    height: 40px;
+    font-size: 24px;
+    margin-bottom: 10px;
+    text-align: start;
+    padding-right: 194px;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: aliceblue;
+}
+
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 10px;
+}
+
+button{
+    font-size: 30px;
+    border-radius: 5px;
+    border: none;
+    background-color: aquamarine;
+}
+
+#lala{
+    background-color: orange;
+}
+
+#ttt{
+    background-color: red;
+}
